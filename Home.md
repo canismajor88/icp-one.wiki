@@ -16,5 +16,5 @@ Here is my image of my forked repo:
 
 ![](https://github.com/canismajor88/icp-one/blob/main/Documentation/ForkedRepo.PNG?raw=true)
 Code images:
-![](https://drive.google.com/file/d/1hyQgMBF7zj3jPnOzcTOypoyxaqGd_4t7/view?usp=sharing)
+![](https://github.com/canismajor88/icp-one/blob/main/Documentation/Code.PNG?raw=true)
 ![](https://github.com/canismajor88/icp-one/blob/main/Documentation/Output.PNG?raw=true)
