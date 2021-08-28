@@ -11,7 +11,7 @@ Then I cloned it on my local machine. From there I added two folders named Sourc
 After these steps I completed the rest of the icp and turned it in.
 
 Here is an image of my pull request with an issue:
-![](https://raw.githubusercontent.com/canismajor88/icp-one/users/cgerman/NewBranch/Documentation/PullRequestWithIssue.PNG)
+![](https://github.com/canismajor88/icp-one/blob/main/Documentation/PullRequestWithIssue.PNG?raw=true)
 Here is my image of my forked repo:
 
 ![](https://github.com/canismajor88/icp-one/blob/main/Documentation/ForkedRepo.PNG?raw=true)
