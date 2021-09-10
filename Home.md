@@ -18,5 +18,5 @@ Here is my image of my forked repo:
 Code images:
 ![](https://github.com/canismajor88/icp-one/blob/main/Documentation/Code.PNG?raw=true)
 ![](https://github.com/canismajor88/icp-one/blob/main/Documentation/Output.PNG?raw=true)
-proof of web storm:
+proof of web storm(I ran webstorm installer and open exe file:
 ![](https://github.com/canismajor88/icp-one/blob/main/Documentation/ProodOfWebStorm.PNG?raw=true)
